@@ -1,5 +1,5 @@
 // Нужен, чтобы Android предлагал установить «Ричи · смены» одной кнопкой; заодно без сети открывается экран загрузки.
-var CACHE = 'richi-smeny-v2';
+var CACHE = 'richi-smeny-v3';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); })); self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
