@@ -3,6 +3,7 @@
   "short_name": "Ричи · смены",
   "description": "Запись на смену — операторы игровой зоны Ричи Клуба",
   "lang": "ru",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
